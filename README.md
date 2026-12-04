@@ -99,17 +99,23 @@ or an adaptation of it carries the **ShareAlike** obligation forward.
 
 ### The attribution you owe
 
-IP2Location LITE requires that **all sites, advertising materials and documentation** mentioning
-features or the use of this database display this acknowledgment:
+IP2Location's own notice for LITE DB1, shipped as `licenses/README_LITE.TXT`, asks every product
+that uses the data for this credit **in a reasonably prominent place** — a website footer, an About
+or credits page, the app's About screen, or its documentation:
 
-> [Your site name or product name] uses the IP2Location LITE database for
-> [IP geolocation](https://lite.ip2location.com).
+> [Product Name] uses the IP2Location LITE database for IP geolocation. https://www.ip2location.com
 
-Referencing this package does **not** discharge that for you. It lands on your product — its about
-screen, its documentation, or its website — with your own name in place of the bracketed part.
+Where HTML is available, the phrase may link to https://www.ip2location.com instead
+(`uses the IP2Location LITE database for [IP geolocation](https://www.ip2location.com)`); the link
+must go there, not to the old lite.ip2location.com.
+
+Referencing this package does **not** discharge that for you. It lands on your product, with your
+own name in place of `[Product Name]`. When you redistribute the zip or an adaptation of it, keep
+the copyright notice below and name CC BY-SA 4.0 with its URL,
+https://creativecommons.org/licenses/by-sa/4.0/.
 
 ## Data source
 
-This package includes **IP geolocation data** from [IP2Location LITE](https://lite.ip2location.com).
-IP2Location LITE is **Copyright (c) 2001-2024 Hexasoft Development Sdn. Bhd.** All Rights Reserved.
-IP2Location is a registered trademark of Hexasoft Development Sdn Bhd.
+This package includes **IP geolocation data** from [IP2Location LITE](https://www.ip2location.com).
+IP2Location LITE DB1 is **Copyright (c) 2001-2026 Hexasoft Development Sdn. Bhd.**, licensed under
+CC BY-SA 4.0. IP2Location is a registered trademark of Hexasoft Development Sdn. Bhd.

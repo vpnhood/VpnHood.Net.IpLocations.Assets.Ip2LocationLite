@@ -521,25 +521,29 @@ That's all there is to it!
 ADDITIONAL LICENSE TERMS - THE IP2LOCATION LITE DATA
 
 Data source
-This package includes IP geolocation data from IP2Location LITE (https://lite.ip2location.com).
-IP2Location LITE is Copyright (c) 2001-2024 Hexasoft Development Sdn. Bhd. All Rights Reserved.
-IP2Location is a registered trademark of Hexasoft Development Sdn Bhd.
+This package includes IP geolocation data from IP2Location LITE DB1 (https://www.ip2location.com).
+Copyright (c) 2001-2026 Hexasoft Development Sdn. Bhd. (the licensor).
+IP2Location is a registered trademark of Hexasoft Development Sdn. Bhd.
 
 License
-The data is licensed under CC BY-SA 4.0. Its full text is shipped with this package as
-licenses/LICENSE-CC-BY-SA-4.0.TXT and is also at
-https://creativecommons.org/licenses/by-sa/4.0/legalcode.
+The data is licensed under the Creative Commons Attribution-ShareAlike 4.0 International License
+(CC BY-SA 4.0), https://creativecommons.org/licenses/by-sa/4.0/. Its full text is shipped with this
+package as licenses/LICENSE-CC-BY-SA-4.0.TXT, IP2Location's own copy.
 
 buildTransitive/IpLocations.zip is a converted form of the IP2Location LITE database - the same
 country ranges in a different container - and is therefore offered under those same terms. Anyone
 redistributing it, or an adaptation of it, carries the ShareAlike obligation forward.
 
 Attribution
-IP2Location LITE requires attribution. All sites, advertising materials and documentation that
-mention features or the use of this database must display this acknowledgment:
+IP2Location's notice (licenses/README_LITE.TXT) requires this credit from every product that uses
+the data, in a reasonably prominent place - a website footer, an About or credits page, the app's
+About screen, or its documentation:
 
-  "[Your site name or product name] uses the IP2Location LITE database for IP geolocation
-  (https://lite.ip2location.com)."
+  [Product Name] uses the IP2Location LITE database for IP geolocation. https://www.ip2location.com
+
+Where HTML is available, the link must be https://www.ip2location.com. Whoever redistributes the
+data or an adaptation of it also keeps the copyright notice above and names CC BY-SA 4.0 with its
+URL.
 
 This obligation is not discharged by this file. It falls on whoever ships a product built with
-this package, in that product's own documentation, about screen or website.
+this package, in that product's own About screen, documentation or website.
