@@ -36,7 +36,8 @@
 
   <PropertyGroup>
     <Company>OmegaHood LLC</Company>
-    <Copyright>© OmegaHood LLC. All rights reserved.</Copyright>
+    <!-- the data is not ours: Hexasoft's, under CC BY-SA 4.0, which no "all rights reserved" may restrict -->
+    <Copyright>IP2Location LITE DB1 data © Hexasoft Development Sdn. Bhd., CC BY-SA 4.0; MSBuild targets © OmegaHood LLC, LGPL-2.1</Copyright>
     <PackageIcon>VpnHood.png</PackageIcon>
     <PackageProjectUrl>https://github.com/vpnhood/VpnHood.Net.IpLocations.Assets.Ip2LocationLite</PackageProjectUrl>
     <RepositoryUrl>https://github.com/vpnhood/VpnHood.Net.IpLocations.Assets.Ip2LocationLite</RepositoryUrl>

@@ -1,19 +1,22 @@
 This package is licensed in TWO PARTS, because it contains two different kinds of thing.
 
-  1. THE DATA - buildTransitive/IpLocations.zip, derived from the IP2Location LITE database - is
-     licensed under the Creative Commons Attribution-ShareAlike 4.0 International license
-     (CC BY-SA 4.0) and carries IP2Location's own attribution requirement. The full text is in
+  1. THE DATA - buildTransitive/IpLocations.zip, converted from the IP2Location LITE DB1 database -
+     is licensed under the Creative Commons Attribution-ShareAlike 4.0 International license
+     (CC BY-SA 4.0), credited in the form IP2Location requests. The full text is in
      licenses/LICENSE-CC-BY-SA-4.0.TXT, and IP2Location's notice in licenses/README_LITE.TXT,
      both shipped with this package. See ADDITIONAL LICENSE TERMS at the end of this file.
 
-  2. EVERYTHING ELSE - the MSBuild targets that place the data - is licensed under the GNU Lesser
-     General Public License version 2.1, reproduced in full below.
+  2. EVERYTHING ELSE - the MSBuild targets that place the data - is Copyright (c) OmegaHood LLC,
+     licensed under the GNU Lesser General Public License version 2.1, reproduced in full below.
 
 The two are separate works: the targets are not derived from the database, and the database is not
 derived from the targets.
 
 --------------------------------------------------------------------------------
---------------------------------------------------------------------------------
+
+                  GNU LESSER GENERAL PUBLIC LICENSE
+                       Version 2.1, February 1999
+
  Copyright (C) 1991, 1999 Free Software Foundation, Inc.
  51 Franklin Street, Fifth Floor, Boston, MA  02110-1301  USA
  Everyone is permitted to copy and distribute verbatim copies
@@ -522,17 +525,30 @@ ADDITIONAL LICENSE TERMS - THE IP2LOCATION LITE DATA
 
 Data source
 This package includes IP geolocation data from IP2Location LITE DB1 (https://www.ip2location.com).
-Copyright (c) 2001-2026 Hexasoft Development Sdn. Bhd. (the licensor).
-IP2Location is a registered trademark of Hexasoft Development Sdn. Bhd.
+Copyright (c) Hexasoft Development Sdn. Bhd., the licensor; its copyright notice, with the years, is
+in licenses/README_LITE.TXT. IP2Location is a registered trademark of Hexasoft Development Sdn. Bhd.
 
 License
 The data is licensed under the Creative Commons Attribution-ShareAlike 4.0 International License
 (CC BY-SA 4.0), https://creativecommons.org/licenses/by-sa/4.0/. Its full text is shipped with this
 package as licenses/LICENSE-CC-BY-SA-4.0.TXT, IP2Location's own copy.
 
-buildTransitive/IpLocations.zip is a converted form of the IP2Location LITE database - the same
-country ranges in a different container - and is therefore offered under those same terms. Anyone
-redistributing it, or an adaptation of it, carries the ShareAlike obligation forward.
+Changes
+buildTransitive/IpLocations.zip is OmegaHood LLC's conversion of the IP2Location LITE DB1 CSV: its
+IP ranges grouped by country code, sorted and merged, one zip entry per country. Rows with no
+country are left out, UM (U.S. Minor Outlying Islands) is counted as US, and the country names are
+left out.
+
+No sublicense
+CC BY-SA 4.0 cannot be sublicensed, so this package grants no license of its own to IP2Location's
+data: everyone who receives the data receives its license from Hexasoft directly (Section 2(a)(5)).
+OmegaHood LLC licenses its conversion under CC BY-SA 4.0 as well, as ShareAlike requires (Section
+3(b)). Anyone redistributing the zip, or an adaptation of it, carries the ShareAlike obligation
+forward and may add no terms that restrict it.
+
+No warranty
+The data is offered as-is, without warranties of any kind: see "No warranty" in
+licenses/README_LITE.TXT and Section 5 of the license.
 
 Attribution
 IP2Location's notice (licenses/README_LITE.TXT) requires this credit from every product that uses

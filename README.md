@@ -90,12 +90,15 @@ This package is licensed in **two parts**, because it holds two different kinds 
 
 | part | licence |
 | --- | --- |
-| `buildTransitive/IpLocations.zip` — the data, derived from IP2Location LITE | **CC BY-SA 4.0**, plus IP2Location's attribution requirement |
+| `buildTransitive/IpLocations.zip` — the data, converted from IP2Location LITE DB1 | **CC BY-SA 4.0**, credited in the form IP2Location requests |
 | the MSBuild targets that place it | LGPL v2.1 |
 
-Both licence texts ship inside the package, under `licenses/`, and `LICENSE` sets out which applies
-to what. The data is a converted form of the IP2Location LITE database, so anyone redistributing it
-or an adaptation of it carries the **ShareAlike** obligation forward.
+The CC BY-SA 4.0 text and IP2Location's notice ship inside the package under `licenses/`; the LGPL
+text is in `LICENSE`, which also sets out which applies to what and what the conversion changed.
+
+CC BY-SA 4.0 cannot be sublicensed: you receive the data's license from IP2Location's owner,
+Hexasoft, directly, and our conversion under the same license. Anyone redistributing the zip or an
+adaptation of it carries the **ShareAlike** obligation forward.
 
 ### The attribution you owe
 
@@ -117,5 +120,6 @@ https://creativecommons.org/licenses/by-sa/4.0/.
 ## Data source
 
 This package includes **IP geolocation data** from [IP2Location LITE](https://www.ip2location.com).
-IP2Location LITE DB1 is **Copyright (c) 2001-2026 Hexasoft Development Sdn. Bhd.**, licensed under
-CC BY-SA 4.0. IP2Location is a registered trademark of Hexasoft Development Sdn. Bhd.
+IP2Location LITE DB1 is **Copyright (c) Hexasoft Development Sdn. Bhd.**, licensed under CC BY-SA
+4.0; the notice with its years is `licenses/README_LITE.TXT`. IP2Location is a registered trademark
+of Hexasoft Development Sdn. Bhd. The data is offered as-is, without warranties of any kind.
