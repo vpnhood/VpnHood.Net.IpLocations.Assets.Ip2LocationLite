@@ -53,8 +53,8 @@
     <None Include="buildTransitive\VpnHood.Net.IpLocations.Assets.Ip2LocationLite.targets" Pack="true" PackagePath="buildTransitive\" />
     <!-- CC BY-SA 4.0 requires that the licence, the copyright notice and the disclaimer travel WITH
          the data. These are IP2Location's own files, verbatim; LICENSE points at them. -->
-    <None Include="Licenses\LICENSE-CC-BY-SA-4.0.TXT" Pack="true" PackagePath="licenses\" />
-    <None Include="Licenses\README_LITE.TXT" Pack="true" PackagePath="licenses\" />
+    <None Include="Licenses\LICENSE-CC-BY-SA-4.0.TXT" Pack="true" PackagePath="licenses/" />
+    <None Include="Licenses\README_LITE.TXT" Pack="true" PackagePath="licenses/" />
     <None Include="..\VpnHood.png" Pack="true" PackagePath="" />
     <None Include="..\LICENSE" Pack="true" PackagePath="" />
     <None Include="..\README.md" Pack="true" PackagePath="" />
